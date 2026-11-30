@@ -1,13 +1,13 @@
 {
   "source": "DeFiLlama",
   "sourceUrl": "https://defillama.com/protocol/fomo",
-  "fetchedAt": "2026-11-23T17:31:14.964Z",
+  "fetchedAt": "2026-11-30T18:31:24.227Z",
   "fees30d": {
-    "raw": 8841570.1,
-    "formatted": "$8.84M"
+    "raw": 8052020.04,
+    "formatted": "$8.05M"
   },
   "dexVolume30d": {
-    "raw": 1118674347,
-    "formatted": "$1.12B"
+    "raw": 1032103608,
+    "formatted": "$1.03B"
   }
 }
